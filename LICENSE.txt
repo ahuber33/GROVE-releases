@@ -1,0 +1,47 @@
+GROVE
+Copyright (c) 2026 Arnaud HUBER. Tous droits réservés.
+
+1. Ce qui est permis
+   Toute personne peut, gratuitement et pour tout usage :
+   - télécharger, depuis la page de publication officielle, les versions de
+     GROVE prêtes à l'emploi, et les installer sur ses ordinateurs ;
+   - les utiliser, et en garder une copie de sauvegarde ;
+   - modifier les exemples de simulation fournis (fichiers YAML), et partager
+     les fichiers de simulation qui en sont tirés ;
+   - utiliser, publier et partager les résultats obtenus avec GROVE. Les
+     fichiers de simulation créés par l'utilisateur et leurs résultats ne sont
+     pas soumis à la présente licence.
+
+2. Ce qui est interdit sans autorisation écrite préalable
+   - distribuer GROVE à des tiers, gratuitement ou non, en tout ou en partie.
+     Pour le partager, donner l'adresse de la page de publication officielle ;
+   - modifier GROVE, ou en tirer un autre logiciel ;
+   - copier ou utiliser son code source. Avoir accès au dépôt du code ne vaut
+     pas autorisation.
+   Tous les autres droits sont réservés, sauf ceux que la loi accorde à
+   l'utilisateur et qu'un contrat ne peut pas retirer.
+
+3. Ce que cette licence ne couvre pas
+   Les composants d'autres auteurs restent soumis à leur propre licence, qui
+   l'emporte pour ce qui les concerne. Ce sont notamment :
+   - Geant4 et ses données ;
+   - les exemples repris de Geant4 (engine/examples/geant4), y compris leurs
+     cartes de champ, qui suivent la licence de Geant4 ;
+   - yaml-cpp ;
+   - Qt et PySide6 (LGPL version 3) ;
+   - Python et ses bibliothèques.
+   Leurs textes sont dans engine/third_party et app/licenses, ou dans le
+   dossier « licenses » de l'application assemblée.
+
+4. Qt et PySide6
+   Toute personne autorisée à utiliser GROVE peut remplacer ou modifier Qt et
+   PySide6, et faire l'ingénierie inverse nécessaire à la mise au point de ces
+   modifications, comme le prévoit la LGPL.
+
+5. Absence de garantie
+   GROVE est fourni en l'état, sans garantie d'aucune sorte, dans les limites
+   permises par la loi. Les résultats de simulation doivent être vérifiés par
+   l'utilisateur.
+
+This product includes software developed by Members of the Geant4 Collaboration
+( http://cern.ch/geant4 ).
